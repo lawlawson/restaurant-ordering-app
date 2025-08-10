@@ -21,10 +21,24 @@ main {
   display: flex;
   align-items: center;
   padding: 10px 0;
+  border-bottom: 1px solid gray;
 }
 
 .food-add-to-cart {
   margin: 0 10px;
+}
+
+.order-summary {
+  display: flex;
+  flex-direction: column;
+}
+
+.complete-order {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
 }
 
 @media (max-width: 768px) {
