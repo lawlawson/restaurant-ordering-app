@@ -1,3 +1,36 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    margin: 0;
-} 
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  margin: 0 auto;
+}
+
+.pizza,
+.hamburger,
+.beer {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.food-add-to-cart {
+  margin: 0 10px;
+}
+
+@media (max-width: 768px) {
+  /* Styles for tablets and mobile devices */
+}
+
+@media (max-width: 480px) {
+  /* Styles for small mobile devices */
+}
